@@ -20,11 +20,10 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🔭 Atualmente trabalhando em: **[nome do projeto atual]**
-- 🌱 Aprendendo/aprimorando: **[tecnologia que você está estudando]**
+- 🔭 Atualmente trabalhando em: **TCC - ReciclaFranca**
+- 🌱 Aprendendo/aprimorando: **Python, Java, Tecnologias de IA/Front-End/Mobile**
 - 💬 Pode me chamar pra falar sobre: **JavaScript, React, Node.js, Python, bancos de dados relacionais**
 - 📫 Como me encontrar: **bryanmmoreira0717@gmail.com**
-- ⚡ Fato curioso: **[algo divertido sobre você]**
 
 <br/>
 
@@ -33,9 +32,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,react,nodejs,py,mysql,html,css,cpp,docker" alt="Ícones de tecnologias" />
 </p>
-
-> Usei o ícone do React também pra representar o React Native, já que os dois compartilham o mesmo logo (o átomo). Se quiser um ícone visualmente diferente pra ele, dá pra trocar por um badge do shields.io (`?logo=react` já cobre os dois).
-
 <br/>
 
 ## 📊 Estatísticas do GitHub
