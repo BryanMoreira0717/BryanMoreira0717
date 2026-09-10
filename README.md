@@ -30,7 +30,7 @@
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,ts,js,react,nodejs,py,mysql,html,css,cpp,docker" alt="Ícones de tecnologias" />
+  <img src="https://skillicons.dev/icons?i=php,ts,js,git,express,tailwind,figma,vscode,react,nodejs,py,mysql,html,css,cpp,docker" alt="Ícones de tecnologias" />
 </p>
 <br/>
 
