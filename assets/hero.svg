@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Bryan Moreira — BryanOS">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03030a"/><stop offset=".55" stop-color="#0a0620"/><stop offset="1" stop-color="#05030f"/>
+    </linearGradient>
+    <linearGradient id="rgb" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ff0055"/><stop offset=".17" stop-color="#ff8a00"/><stop offset=".33" stop-color="#ffe600"/>
+      <stop offset=".5" stop-color="#00ff88"/><stop offset=".67" stop-color="#00c8ff"/><stop offset=".83" stop-color="#8a2bff"/><stop offset="1" stop-color="#ff0055"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rgbv" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="560" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ff0055"/><stop offset=".17" stop-color="#ff8a00"/><stop offset=".33" stop-color="#ffe600"/>
+      <stop offset=".5" stop-color="#00ff88"/><stop offset=".67" stop-color="#00c8ff"/><stop offset=".83" stop-color="#8a2bff"/><stop offset="1" stop-color="#ff0055"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;0 560" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="238" x2="0" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c9d6ff"/><stop offset=".52" stop-color="#5a6aa8"/>
+      <stop offset=".6" stop-color="#e9eeff"/><stop offset="1" stop-color="#9fb2ff"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-300 0;1500 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="reflfade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="refl" maskUnits="userSpaceOnUse" x="0" y="330" width="1200" height="140"><rect x="0" y="330" width="1200" height="140" fill="url(#reflfade)"/></mask>
+    <linearGradient id="floorfade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".25" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/>
+    </linearGradient>
+    <mask id="floor" maskUnits="userSpaceOnUse" x="0" y="330" width="1200" height="230"><rect x="0" y="330" width="1200" height="230" fill="url(#floorfade)"/></mask>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8a2bff" stop-opacity=".55"/><stop offset=".6" stop-color="#3b2bff" stop-opacity=".15"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="led" x="-300%" y="-10%" width="700%" height="120%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="card"><rect width="1200" height="560" rx="26"/></clipPath>
+    <text id="nm" x="600" y="318" text-anchor="middle" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" letter-spacing="8">BRYAN MOREIRA</text>
+    <style>
+      .hl{animation:fw 1.6s linear infinite}
+      @keyframes fw{to{transform:translateY(18px)}}
+      .portal{transform-origin:600px 330px;animation:sp 18s linear infinite}
+      .portal2{transform-origin:600px 330px;animation:sp 11s linear infinite reverse}
+      @keyframes sp{to{transform:rotate(360deg)}}
+      .gr{animation:gr 6s infinite steps(1)}
+      .gc{animation:gc 6s infinite steps(1)}
+      @keyframes gr{0%,86%,100%{transform:translate(0,0);opacity:0}87%{transform:translate(-6px,2px);opacity:.85}89%{transform:translate(5px,-2px);opacity:.85}91%{transform:translate(-3px,0);opacity:.85}93%{opacity:0}}
+      @keyframes gc{0%,86%,100%{transform:translate(0,0);opacity:0}87%{transform:translate(6px,-2px);opacity:.85}89%{transform:translate(-5px,2px);opacity:.85}91%{transform:translate(3px,0);opacity:.85}93%{opacity:0}}
+      .role{opacity:0;animation:rl 12s infinite}
+      @keyframes rl{0%{opacity:0;letter-spacing:18px}4%{opacity:1;letter-spacing:7px}22%{opacity:1;letter-spacing:7px}25%,100%{opacity:0;letter-spacing:2px}}
+      .star{animation:tw 3s ease-in-out infinite}
+      @keyframes tw{50%{opacity:.15}}
+      .scan{animation:sc 7s linear infinite}
+      @keyframes sc{from{transform:translateY(-30px)}to{transform:translateY(560px)}}
+      .boot{animation:bt 1.2s steps(1) infinite}
+      @keyframes bt{50%{opacity:.35}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="560" fill="url(#sky)"/>
+    <!-- estrelas -->
+    <g fill="#cfd8ff">
+      <circle class="star" style="animation-delay:0.00s" cx="10" cy="8" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:0.37s" cx="207" cy="91" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:0.74s" cx="404" cy="174" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:1.11s" cx="601" cy="257" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:1.48s" cx="798" cy="40" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:1.85s" cx="995" cy="123" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:2.22s" cx="12" cy="206" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:2.59s" cx="209" cy="289" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:2.96s" cx="406" cy="72" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:0.33s" cx="603" cy="155" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:0.70s" cx="800" cy="238" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:1.07s" cx="997" cy="21" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:1.44s" cx="14" cy="104" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:1.81s" cx="211" cy="187" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:2.18s" cx="408" cy="270" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:2.55s" cx="605" cy="53" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:2.92s" cx="802" cy="136" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:0.29s" cx="999" cy="219" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:0.66s" cx="16" cy="302" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:1.03s" cx="213" cy="85" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:1.40s" cx="410" cy="168" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:1.77s" cx="607" cy="251" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:2.14s" cx="804" cy="34" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:2.51s" cx="1001" cy="117" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:2.88s" cx="18" cy="200" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:0.25s" cx="215" cy="283" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:0.62s" cx="412" cy="66" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:0.99s" cx="609" cy="149" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:1.36s" cx="806" cy="232" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:1.73s" cx="1003" cy="15" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:2.10s" cx="20" cy="98" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:2.47s" cx="217" cy="181" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:2.84s" cx="414" cy="264" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:0.21s" cx="611" cy="47" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:0.58s" cx="808" cy="130" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:0.95s" cx="1005" cy="213" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:1.32s" cx="22" cy="296" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:1.69s" cx="219" cy="79" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:2.06s" cx="416" cy="162" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:2.43s" cx="613" cy="245" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:2.80s" cx="810" cy="28" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:0.17s" cx="1007" cy="111" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:0.54s" cx="24" cy="194" r="0.60" opacity=".8"/><circle class="star" style="animation-delay:0.91s" cx="221" cy="277" r="1.05" opacity=".8"/><circle class="star" style="animation-delay:1.28s" cx="418" cy="60" r="1.50" opacity=".8"/><circle class="star" style="animation-delay:1.65s" cx="615" cy="143" r="0.60" opacity=".8"/>
+    </g>
+    <!-- portal / sol -->
+    <circle cx="600" cy="330" r="260" fill="url(#sun)"/>
+    <g class="portal"><circle cx="600" cy="330" r="200" fill="none" stroke="url(#rgb)" stroke-width="2.5" stroke-dasharray="180 40 20 40" opacity=".75"/></g>
+    <g class="portal2"><circle cx="600" cy="330" r="228" fill="none" stroke="#8fa8ff" stroke-opacity=".25" stroke-dasharray="2 9"/></g>
+
+    <!-- chão de vidro -->
+    <rect x="0" y="330" width="1200" height="230" fill="#06040f" opacity=".85"/>
+    <g mask="url(#floor)" stroke="#7a5cff" stroke-opacity=".55" stroke-width="1.2">
+      <line x1="488" y1="330" x2="-940" y2="560"/><line x1="496" y1="330" x2="-830" y2="560"/><line x1="504" y1="330" x2="-720" y2="560"/><line x1="512" y1="330" x2="-610" y2="560"/><line x1="520" y1="330" x2="-500" y2="560"/><line x1="528" y1="330" x2="-390" y2="560"/><line x1="536" y1="330" x2="-280" y2="560"/><line x1="544" y1="330" x2="-170" y2="560"/><line x1="552" y1="330" x2="-60" y2="560"/><line x1="560" y1="330" x2="50" y2="560"/><line x1="568" y1="330" x2="160" y2="560"/><line x1="576" y1="330" x2="270" y2="560"/><line x1="584" y1="330" x2="380" y2="560"/><line x1="592" y1="330" x2="490" y2="560"/><line x1="600" y1="330" x2="600" y2="560"/><line x1="608" y1="330" x2="710" y2="560"/><line x1="616" y1="330" x2="820" y2="560"/><line x1="624" y1="330" x2="930" y2="560"/><line x1="632" y1="330" x2="1040" y2="560"/><line x1="640" y1="330" x2="1150" y2="560"/><line x1="648" y1="330" x2="1260" y2="560"/><line x1="656" y1="330" x2="1370" y2="560"/><line x1="664" y1="330" x2="1480" y2="560"/><line x1="672" y1="330" x2="1590" y2="560"/><line x1="680" y1="330" x2="1700" y2="560"/><line x1="688" y1="330" x2="1810" y2="560"/><line x1="696" y1="330" x2="1920" y2="560"/><line x1="704" y1="330" x2="2030" y2="560"/><line x1="712" y1="330" x2="2140" y2="560"/>
+      <g class="hl"><line x1="0" y1="334.0" x2="1200" y2="334.0"/><line x1="0" y1="339.3" x2="1200" y2="339.3"/><line x1="0" y1="346.2" x2="1200" y2="346.2"/><line x1="0" y1="355.4" x2="1200" y2="355.4"/><line x1="0" y1="367.6" x2="1200" y2="367.6"/><line x1="0" y1="383.6" x2="1200" y2="383.6"/><line x1="0" y1="404.8" x2="1200" y2="404.8"/><line x1="0" y1="432.7" x2="1200" y2="432.7"/><line x1="0" y1="469.6" x2="1200" y2="469.6"/><line x1="0" y1="518.2" x2="1200" y2="518.2"/><line x1="0" y1="582.5" x2="1200" y2="582.5"/><line x1="0" y1="667.3" x2="1200" y2="667.3"/></g>
+    </g>
+    <!-- horizonte RGB -->
+    <rect x="0" y="329" width="1200" height="3" fill="url(#rgb)"/>
+    <rect x="0" y="324" width="1200" height="12" fill="url(#rgb)" opacity=".35" filter="url(#soft)"/>
+
+    <!-- nome (glitch RGB + cromado + brilho) -->
+    <use href="#nm" class="gr" fill="#ff0055"/>
+    <use href="#nm" class="gc" fill="#00e5ff"/>
+    <use href="#nm" fill="url(#chrome)" filter="url(#glow)"/>
+    <use href="#nm" fill="url(#shine)" opacity=".65"/>
+    <!-- reflexo espelhado no vidro -->
+    <g mask="url(#refl)">
+      <g transform="translate(0 666) scale(1 -1)">
+        <use href="#nm" fill="url(#chrome)" opacity=".55"/>
+      </g>
+    </g>
+
+    <text x="600" y="150" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" letter-spacing="4" fill="#9aa8e0">
+      <tspan fill="#00ff88" class="boot">●</tspan> BRYANOS v2026 · SISTEMA INICIADO
+    </text>
+
+    <text class="role" style="animation-delay:0s" x="600" y="480" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="19" font-weight="700" letter-spacing="7" fill="#e8f1ff">FULL STACK DEVELOPER</text>
+<text class="role" style="animation-delay:3s" x="600" y="480" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="19" font-weight="700" letter-spacing="7" fill="#e8f1ff">CRIADOR DO SYSHUB</text>
+<text class="role" style="animation-delay:6s" x="600" y="480" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="19" font-weight="700" letter-spacing="7" fill="#e8f1ff">DESKTOP · WEB · MOBILE</text>
+<text class="role" style="animation-delay:9s" x="600" y="480" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="19" font-weight="700" letter-spacing="7" fill="#e8f1ff">SEMPRE COMPILANDO IDEIAS</text>
+    <text x="600" y="516" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="13" fill="#7f8bc0" letter-spacing="2">C# · .NET · TypeScript · React · Node.js · Python · Docker</text>
+
+    <!-- scanline -->
+    <rect class="scan" x="0" y="0" width="1200" height="24" fill="#a8b8ff" opacity=".035"/>
+
+    <!-- fitas de LED RGB nas laterais -->
+    <rect x="0" y="0" width="7" height="560" fill="url(#rgbv)"/>
+    <rect x="1193" y="0" width="7" height="560" fill="url(#rgbv)"/>
+    <rect x="-6" y="0" width="30" height="560" fill="url(#rgbv)" opacity=".55" filter="url(#led)"/>
+    <rect x="1176" y="0" width="30" height="560" fill="url(#rgbv)" opacity=".55" filter="url(#led)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="558" rx="26" fill="none" stroke="url(#rgb)" stroke-width="2" opacity=".7"/>
+</svg>
