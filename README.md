@@ -76,7 +76,12 @@
 <summary><picture><img src="./assets/run-projetos.svg" alt="projetos/ · outros experimentos (clique para abrir)" width="100%"/></picture></summary>
 <br/>
 <div align="center">
-  <a href="https://github.com/BryanMoreira0717/PlantLab"><img src="./assets/card-plantlab.svg" alt="PlantLab 3D" width="60%"/></a>
+<table>
+  <tr>
+    <td><a href="https://github.com/BryanMoreira0717/PlantLab"><img src="./assets/card-plantlab.svg" alt="PlantLab 3D" width="100%"/></a></td>
+    <td><a href="https://github.com/BryanMoreira0717/api"><img src="./assets/card-api.svg" alt="API Node + MySQL" width="100%"/></a></td>
+  </tr>
+</table>
 </div>
 <br/>
 </details>
