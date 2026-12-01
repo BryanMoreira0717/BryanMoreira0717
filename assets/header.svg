@@ -121,7 +121,7 @@
       <g clip-path="url(#c3)"><text x="60" y="262" fill="#7aa2ff">&gt; Desktop · Web · Mobile</text></g>
     </g>
 
-    <text x="60" y="320" class="sans" font-size="17" fill="#c8d2f0" opacity=".85">C# · .NET · TypeScript · React · Node.js · Python · Flutter</text>
+    <text x="60" y="320" class="sans" font-size="17" fill="#c8d2f0" opacity=".85">C# · .NET · TypeScript · React · Node.js · Python · Docker</text>
     <g transform="translate(60 342)">
       <circle cx="7" cy="7" r="6" fill="#2ee59d" class="pulse"/>
       <text x="22" y="12" class="mono" font-size="14" fill="#2ee59d">disponível para projetos e trocas de ideia</text>
@@ -134,7 +134,7 @@
         <rect width="440" height="38" rx="16" fill="#1a2445" opacity=".9"/>
         <rect y="22" width="440" height="16" fill="#1a2445" opacity=".9"/>
         <circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
-        <text x="220" y="24" text-anchor="middle" class="mono" font-size="13" fill="#8fa3d9">bryan@dev: ~</text>
+        <text x="220" y="24" text-anchor="middle" class="mono" font-size="13" fill="#8fa3d9">bryan@bryanos: ~</text>
 
         <g class="mono" font-size="15">
           <g class="l" style="animation-delay:0s"><text x="22" y="72"><tspan fill="#2ee59d">❯</tspan><tspan fill="#e6ecff"> whoami</tspan></text></g>

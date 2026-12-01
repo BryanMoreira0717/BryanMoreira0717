@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="BryanOS: sobre mim">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060914"/><stop offset="1" stop-color="#0d0b22"/></linearGradient>
+    <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#3b6cff"/><stop offset="1" stop-color="#a24bff"/></linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#8fa8ff" opacity=".035"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <clipPath id="card"><rect width="1200" height="400" rx="22"/></clipPath>
+    <style>
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}
+      .sans{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+      .ln{opacity:0;animation:ln 16s infinite}
+      @keyframes ln{0%{opacity:0}1%{opacity:1}90%{opacity:1}95%,100%{opacity:0}}
+      .spin{transform-box:fill-box;transform-origin:center;animation:sp 1s linear infinite}
+      @keyframes sp{to{transform:rotate(360deg)}}
+      .cur{animation:bk 1s steps(1) infinite}
+      @keyframes bk{50%{opacity:0}}
+      .ring{transform-origin:1010px 150px;animation:sp 12s linear infinite}
+      .ring2{transform-origin:1010px 150px;animation:sp 8s linear infinite reverse}
+      .bar{transform-box:fill-box;transform-origin:left;animation:br 3s ease-in-out infinite alternate}
+      @keyframes br{from{transform:scaleX(.55)}to{transform:scaleX(.92)}}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <g filter="url(#blur)"><circle cx="1010" cy="140" r="150" fill="#6a3dff" opacity=".3"/></g>
+    <rect width="1200" height="400" fill="url(#scan)"/>
+
+    <rect width="1200" height="40" fill="#121a35"/>
+    <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+    <text x="600" y="25" text-anchor="middle" class="mono" font-size="13" fill="#8fa3d9">bryan@bryanos: ~/sobre-mim</text>
+
+    <g class="mono" font-size="15">
+            <g class="ln" style="animation-delay:0.35s" transform="translate(40 88)"><text x="0" y="0" fill="#7d8fc4">BryanOS 2026.12 · kernel bryan-dev · iniciando...</text></g>
+      <g class="ln" style="animation-delay:0.90s" transform="translate(40 115)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Carregando café</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">☕ 100%</text></g>
+      <g class="ln" style="animation-delay:1.45s" transform="translate(40 142)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Montando /home/bryan</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">Full Stack Developer</text></g>
+      <g class="ln" style="animation-delay:2.00s" transform="translate(40 169)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Módulo desktop</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">C# · .NET · WinUI 3</text></g>
+      <g class="ln" style="animation-delay:2.55s" transform="translate(40 196)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Módulo web</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">React · TypeScript · Node.js · Express</text></g>
+      <g class="ln" style="animation-delay:3.10s" transform="translate(40 223)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Módulo mobile</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">React Native · Expo</text></g>
+      <g class="ln" style="animation-delay:3.65s" transform="translate(40 250)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Módulo dados</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">MySQL · PostgreSQL</text></g>
+      <g class="ln" style="animation-delay:4.20s" transform="translate(40 277)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#2ee59d" font-weight="700" xml:space="preserve">  OK  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Módulo infra</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#b48cff">Docker · Git · Vercel</text></g>
+      <g class="ln" style="animation-delay:4.75s" transform="translate(40 304)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#febc2e" font-weight="700" xml:space="preserve"> .... </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Aprendendo</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#febc2e">IA aplicada · Python · Java</text><g transform="translate(700 -5)"><circle r="6" fill="none" stroke="#febc2e" stroke-width="2" stroke-dasharray="20 18" class="spin"/></g></g>
+      <g class="ln" style="animation-delay:5.30s" transform="translate(40 331)"><text x="0" y="0"><tspan fill="#5b6a99">[</tspan><tspan fill="#ff5c8a" font-weight="700" xml:space="preserve">  &lt;3  </tspan><tspan fill="#5b6a99">]</tspan><tspan fill="#dfe6ff" dx="10">Papo bom sobre</tspan></text><text x="300" y="0" fill="#3a4672">············</text><text x="420" y="0" fill="#ff5c8a">JS, React, Node, Python e SQL</text></g>
+      <g class="ln" style="animation-delay:5.85s" transform="translate(40 364)">
+        <text x="0" y="0"><tspan fill="#2ee59d">bryan@bryanos</tspan><tspan fill="#dfe6ff">:</tspan><tspan fill="#7aa2ff">~</tspan><tspan fill="#dfe6ff">$ pronto pra codar</tspan></text>
+        <rect x="318" y="-14" width="9" height="18" fill="#5ce1e6" class="cur"/>
+      </g>
+    </g>
+
+    <!-- right panel: ID -->
+    <line x1="880" y1="64" x2="880" y2="370" stroke="#26305a"/>
+    <g class="ring"><circle cx="1010" cy="150" r="60" fill="none" stroke="url(#acc)" stroke-width="2" stroke-dasharray="8 10"/></g>
+    <g class="ring2"><circle cx="1010" cy="150" r="70" fill="none" stroke="#5ce1e6" stroke-opacity=".5" stroke-dasharray="50 34"/></g>
+    <circle cx="1010" cy="150" r="48" fill="url(#acc)"/>
+    <text x="1010" y="163" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#fff">BM</text>
+    <text x="1010" y="252" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#f1f5ff">Bryan Moreira</text>
+    <text x="1010" y="274" text-anchor="middle" class="mono" font-size="12" fill="#8fa3d9">Full Stack · Brasil</text>
+    <g class="mono" font-size="11.5" fill="#8fa3d9">
+      <text x="920" y="310">energia criativa</text>
+      <rect x="920" y="318" width="180" height="8" rx="4" fill="#1d2748"/>
+      <rect class="bar" x="920" y="318" width="180" height="8" rx="4" fill="url(#acc)"/>
+      <text x="920" y="348">status</text>
+      <circle cx="972" cy="344" r="4" fill="#2ee59d" class="cur"/>
+      <text x="982" y="348" fill="#2ee59d">compilando ideias</text>
+    </g>
+    <rect x=".5" y=".5" width="1199" height="399" rx="22" fill="none" stroke="#6f84d6" stroke-opacity=".25"/>
+  </g>
+</svg>

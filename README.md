@@ -1,4 +1,8 @@
-<!-- README de perfil — Bryan Moreira · as artes animadas ficam em /assets -->
+<!--
+  BryanOS · README de perfil do Bryan Moreira
+  Todas as artes em /assets foram feitas do zero para este perfil.
+  O monitor do sistema é regenerado todo dia por .github/workflows/monitor.yml
+-->
 
 <div align="center">
 
@@ -6,27 +10,26 @@
   <img src="./assets/header.svg" alt="Bryan Moreira — Full Stack Developer" width="100%"/>
 </a>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/bryan-miguel-moreira-80b79226b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:bryanmmoreira0717@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://sys-hub.vercel.app"><img src="https://img.shields.io/badge/SysHub-site-7C5CFF?style=for-the-badge&logo=windows&logoColor=white" alt="Site do SysHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=BryanMoreira0717&color=7C5CFF&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil"/>
-
-</div>
-
 <br/>
 
-## 🚀 No que estou trabalhando agora
+<a href="https://www.linkedin.com/in/bryan-miguel-moreira-80b79226b/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="56"/></a>
+<a href="mailto:bryanmmoreira0717@gmail.com"><img src="./assets/btn-email.svg" alt="E-mail" height="56"/></a>
+<a href="https://sys-hub.vercel.app"><img src="./assets/btn-syshub.svg" alt="Site do SysHub" height="56"/></a>
 
-<div align="center">
-  <a href="https://github.com/BryanMoreira0717/SysHub-releases">
-    <img src="./assets/syshub.svg" alt="SysHub: app nativo de monitoramento para Windows" width="100%"/>
-  </a>
-  <br/><br/>
-  <a href="https://github.com/BryanMoreira0717/SysHub-releases/releases/latest/download/SysHubApp-win-Setup.exe">
-    <img src="https://raw.githubusercontent.com/BryanMoreira0717/SysHub-releases/main/assets/download.svg" alt="Baixar o SysHub para Windows" width="340"/>
-  </a>
+<br/><br/>
+
+<img src="./assets/sec-01.svg" alt="01 · Trabalhando agora" width="100%"/>
+
+<a href="https://github.com/BryanMoreira0717/SysHub-releases">
+  <img src="./assets/syshub.svg" alt="SysHub: app nativo de monitoramento para Windows" width="100%"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/BryanMoreira0717/SysHub-releases/releases/latest/download/SysHubApp-win-Setup.exe">
+  <img src="https://raw.githubusercontent.com/BryanMoreira0717/SysHub-releases/main/assets/download.svg" alt="Baixar o SysHub para Windows" width="340"/>
+</a>
+
 </div>
 
 <details>
@@ -42,94 +45,59 @@
 
 <br/>
 
-## 🎓 Meu TCC
-
 <div align="center">
-  <a href="https://github.com/BryanMoreira0717/Mobile-RF">
-    <img src="./assets/tcc.svg" alt="TCC: Reaproveita Franca, economia circular para o polo calçadista de Franca-SP" width="100%"/>
-  </a>
-</div>
+
+<img src="./assets/sec-02.svg" alt="02 · Meu TCC" width="100%"/>
+
+<a href="https://github.com/BryanMoreira0717/Mobile-RF">
+  <img src="./assets/tcc.svg" alt="TCC: Reaproveita Franca, economia circular para o polo calçadista de Franca-SP" width="100%"/>
+</a>
+
+<br/><br/>
+
+<img src="./assets/sec-03.svg" alt="03 · Meu assistente" width="100%"/>
+
+<img src="./assets/vision.svg" alt="V.I.S.I.O.N: meu assistente pessoal com IA, estilo Jarvis" width="100%"/>
+
+<br/><br/>
+
+<img src="./assets/sec-04.svg" alt="04 · Quem sou eu" width="100%"/>
+
+<img src="./assets/boot.svg" alt="BryanOS bootando: Full Stack Developer; desktop com C#, .NET e WinUI 3; web com React, TypeScript, Node.js e Express; mobile com React Native e Expo; dados com MySQL e PostgreSQL; infra com Docker, Git e Vercel; aprendendo IA aplicada, Python e Java" width="100%"/>
+
+<br/><br/>
+
+<img src="./assets/sec-05.svg" alt="05 · Arsenal" width="100%"/>
 
 <br/>
 
-## 👨‍💻 Sobre mim
-
-```ts
-const bryan = {
-  nome: "Bryan Miguel Moreira",
-  cargo: "Full Stack Developer",
-  agora: ["SysHub v5 · C# / .NET 10 / WinUI 3", "TCC · Reaproveita Franca"],
-  stack: {
-    desktop: ["C#", ".NET", "WinUI 3"],
-    front:   ["React", "TypeScript", "Tailwind", "Three.js"],
-    back:    ["Node.js", "Express", "FastAPI", "PHP"],
-    mobile:  ["React Native", "Expo", "Flutter"],
-    dados:   ["MySQL", "PostgreSQL", "Prisma"],
-    infra:   ["Docker", "Git", "Vercel"],
-  },
-  aprendendo: ["IA aplicada", "Python", "Java"],
-  papoBom: "JavaScript, React, Node.js, Python e bancos relacionais",
-  contato: "bryanmmoreira0717@gmail.com",
-};
-```
-
+<img src="https://skillicons.dev/icons?i=cs,dotnet,windows,ts,js,react,nodejs,express,py,fastapi&perline=10" alt="C#, .NET, Windows, TypeScript, JavaScript, React, Node.js, Express, Python, FastAPI"/>
 <br/>
-
-## 🛠️ Tecnologias
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,windows,ts,js,react,nodejs,express,py,fastapi&perline=10" alt="Tecnologias 1"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,php,mysql,postgres,prisma,docker,threejs,tailwind,figma&perline=10" alt="Tecnologias 2"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,vercel&perline=10" alt="Tecnologias 3"/>
-</div>
-
+<img src="https://skillicons.dev/icons?i=php,mysql,postgres,docker,tailwind,figma&perline=10" alt="PHP, MySQL, PostgreSQL, Docker, Tailwind, Figma"/>
 <br/>
+<img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,vercel&perline=10" alt="HTML, CSS, Git, GitHub, VS Code, Vercel"/>
 
-## 📂 Projetos em destaque
+<br/><br/>
 
-<div align="center">
+<img src="./assets/sec-06.svg" alt="06 · Mais projetos" width="100%"/>
+
 <table>
   <tr>
     <td><a href="https://github.com/BryanMoreira0717/PlantLab"><img src="./assets/card-plantlab.svg" alt="PlantLab 3D" width="100%"/></a></td>
-    <td><img src="./assets/card-vision.svg" alt="V.I.S.I.O.N: assistente pessoal com IA (repositório privado)" width="100%"/></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/BryanMoreira0717/api"><img src="./assets/card-api.svg" alt="API Node + MySQL" width="100%"/></a></td>
-    <td><a href="https://github.com/BryanMoreira0717/Mobile-RF"><img src="./assets/card-mobile-rf.svg" alt="Mobile Reaproveita Franca" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><a href="https://github.com/BryanMoreira0717/php"><img src="./assets/card-php.svg" alt="PHP WorldSkills" width="50%"/></a></td>
   </tr>
 </table>
-</div>
 
 <br/>
 
-## 📊 Estatísticas
+<img src="./assets/sec-07.svg" alt="07 · Monitor do sistema" width="100%"/>
 
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=BryanMoreira0717&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1f&title_color=b48cff&icon_color=5ce1e6&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="170"/>
-  <img src="https://streak-stats.demolab.com/?user=BryanMoreira0717&theme=tokyonight&hide_border=true&background=0a0f1f&ring=7C5CFF&fire=5CE1E6&currStreakLabel=B48CFF&locale=pt_BR" alt="Sequência de contribuições" height="170"/>
-  <br/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=BryanMoreira0717&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0f1f&title_color=b48cff&langs_count=8" alt="Linguagens mais usadas" height="170"/>
-</div>
+<img src="./assets/monitor.svg" alt="Monitor do sistema: contribuições, sequências e atividade semanal no GitHub" width="100%"/>
 
-<br/>
+<br/><br/>
 
-## 🐍 A cobrinha comendo meus commits
+<img src="./assets/footer.svg" alt="Valeu pela visita!" width="100%"/>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BryanMoreira0717/BryanMoreira0717/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BryanMoreira0717/BryanMoreira0717/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/BryanMoreira0717/BryanMoreira0717/output/github-snake-dark.svg" alt="Cobrinha comendo o gráfico de contribuições"/>
-  </picture>
-</div>
+<img src="https://komarev.com/ghpvc/?username=BryanMoreira0717&color=7C5CFF&style=flat-square&label=visitas" alt="Visitas ao perfil"/>
 
-<br/>
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Valeu pela visita!" width="100%"/>
 </div>

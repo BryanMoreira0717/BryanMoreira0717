@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="01 Trabalhando agora">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#5ce1e6"/></linearGradient>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#5ce1e6" stop-opacity=".9"/><stop offset="1" stop-color="#5ce1e6" stop-opacity="0"/></linearGradient>
+    <filter id="gl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .d{animation:mv 3.5s cubic-bezier(.6,0,.4,1) infinite}
+      @keyframes mv{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(765px);opacity:0}}
+      .bk{animation:bk 1.1s steps(1) infinite}
+      @keyframes bk{50%{opacity:0}}
+    </style>
+  </defs>
+  <text x="6" y="50" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="16" font-weight="700" fill="url(#g)">//</text>
+  <text x="34" y="50" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="30" font-weight="800" fill="url(#g)">01</text>
+  <rect x="84" y="24" width="2" height="34" fill="#7c5cff" opacity=".6"/>
+  <text x="102" y="50" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#e8edff" textLength="275" lengthAdjust="spacingAndGlyphs">Trabalhando agora</text>
+  <rect class="bk" x="383" y="28" width="12" height="26" fill="#5ce1e6"/>
+  <text x="104" y="74" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="12.5" fill="#5ce1e6" opacity=".8">› o app que tá no forno</text>
+  <line x1="405" y1="41" x2="1194" y2="41" stroke="url(#fade)" stroke-width="1.5" opacity=".5"/>
+  <circle class="d" cx="405" cy="41" r="3.5" fill="#5ce1e6" filter="url(#gl)"/>
+</svg>
