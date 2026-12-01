@@ -93,11 +93,14 @@ const bryan = {
 <table>
   <tr>
     <td><a href="https://github.com/BryanMoreira0717/PlantLab"><img src="./assets/card-plantlab.svg" alt="PlantLab 3D" width="100%"/></a></td>
-    <td><a href="https://github.com/BryanMoreira0717/api"><img src="./assets/card-api.svg" alt="API Node + MySQL" width="100%"/></a></td>
+    <td><img src="./assets/card-vision.svg" alt="V.I.S.I.O.N: assistente pessoal com IA (repositório privado)" width="100%"/></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/BryanMoreira0717/api"><img src="./assets/card-api.svg" alt="API Node + MySQL" width="100%"/></a></td>
     <td><a href="https://github.com/BryanMoreira0717/Mobile-RF"><img src="./assets/card-mobile-rf.svg" alt="Mobile Reaproveita Franca" width="100%"/></a></td>
-    <td><a href="https://github.com/BryanMoreira0717/php"><img src="./assets/card-php.svg" alt="PHP WorldSkills" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://github.com/BryanMoreira0717/php"><img src="./assets/card-php.svg" alt="PHP WorldSkills" width="50%"/></a></td>
   </tr>
 </table>
 </div>
