@@ -12,6 +12,8 @@
 
 <br/>
 
+<a href="https://bryanmmoreira.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Ver meu portfólio" height="68"/></a>
+
 <a href="https://www.linkedin.com/in/bryan-miguel-moreira-80b79226b/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="56"/></a>
 <a href="mailto:bryanmmoreira0717@gmail.com"><img src="./assets/btn-email.svg" alt="E-mail" height="56"/></a>
 <a href="https://sys-hub.vercel.app"><img src="./assets/btn-syshub.svg" alt="Site do SysHub" height="56"/></a>

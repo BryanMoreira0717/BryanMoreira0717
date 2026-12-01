@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="Portfólio">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ff0055"/><stop offset=".17" stop-color="#ff8a00"/><stop offset=".33" stop-color="#ffe600"/><stop offset=".5" stop-color="#00ff88"/><stop offset=".67" stop-color="#00c8ff"/><stop offset=".83" stop-color="#8a2bff"/><stop offset="1" stop-color="#ff0055"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;260 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6cff"/><stop offset=".6" stop-color="#a24bff"/><stop offset="1" stop-color="#5ce1e6"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#141a36"/></linearGradient>
+    <filter id="gl" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+    <style>
+      .ic{animation:f 3s ease-in-out infinite}
+      @keyframes f{50%{transform:translateY(-2px)}}
+      .ar{animation:a 1.4s ease-in-out infinite}
+      @keyframes a{50%{transform:translate(3px,-3px)}}
+    </style>
+  </defs>
+  <rect x="2" y="2" width="256" height="60" rx="16" fill="none" stroke="url(#g)" stroke-width="4" opacity=".55" filter="url(#gl)"/>
+  <rect x="1" y="1" width="258" height="62" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="258" height="62" rx="16" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <rect x="12" y="12" width="40" height="40" rx="11" fill="url(#ic)"/>
+  <g transform="translate(32 32)"><g class="ic"><rect x="-13" y="-10" width="26" height="20" rx="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M-13 -4H13" stroke="#fff" stroke-width="2"/><circle cx="-9" cy="-7" r="1" fill="#fff"/><circle cx="-5.5" cy="-7" r="1" fill="#fff"/><path d="M-5 2l-3 3 3 3M5 2l3 3-3 3" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="66" y="30" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" fill="#f1f5ff">Portfólio</text>
+  <text x="66" y="48" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="11.5" fill="#9fb2ff">bryanmmoreira.vercel.app</text>
+  <g class="ar"><text x="244" y="38" text-anchor="end" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#5ce1e6">↗</text></g>
+</svg>
