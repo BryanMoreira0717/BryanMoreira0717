@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Valeu pela visita!">
+  <defs>
+    <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#3b6cff"/><stop offset=".5" stop-color="#a24bff"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+    <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="400" x2="800" y1="0" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#8fb0ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#b48cff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-400 0;400 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .sans{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}
+      .a{animation:m 9s linear infinite}
+      .b{animation:m 14s linear infinite reverse}
+      .c{animation:m 6s linear infinite}
+      @keyframes m{to{transform:translateX(-1200px)}}
+      .hb{animation:hb 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes hb{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}
+    </style>
+  </defs>
+  <text x="600" y="52" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="url(#t)">Valeu pela visita!</text>
+  <text x="600" y="80" text-anchor="middle" class="mono" font-size="14" fill="#8fa3d9">feito com café, código e <tspan class="hb" fill="#ff5c8a">♥</tspan> no Brasil</text>
+  <g opacity=".35" class="b"><path d="M0 140 Q150 105 300 140 T600 140 T900 140 T1200 140 T1500 140 T1800 140 T2100 140 T2400 140 V190 H0Z" fill="url(#w1)"/></g>
+  <g opacity=".5" class="a"><path d="M0 152 Q150 125 300 152 T600 152 T900 152 T1200 152 T1500 152 T1800 152 T2100 152 T2400 152 V190 H0Z" fill="url(#w1)"/></g>
+  <g opacity=".9" class="c"><path d="M0 165 Q150 148 300 165 T600 165 T900 165 T1200 165 T1500 165 T1800 165 T2100 165 T2400 165 V190 H0Z" fill="url(#w1)"/></g>
+</svg>
